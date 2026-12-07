@@ -437,7 +437,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
     <div class="hero-r">
       <aside class="cd verre" aria-live="polite">
         <span class="lab">Prochaine session</span>
-        <p class="date">Vendredi 4 décembre 2026</p>
+        <p class="date">Vendredi 5 février 2027</p>
         <p class="row"><svg class="ico"><use href="#i-date"/></svg>9h15 – 17h00</p>
         <p class="row"><svg class="ico"><use href="#i-lieu"/></svg>START LAB, 54 rue de Tilloy, Beauvais</p>
         <div class="cd-grid" id="cd">
@@ -447,7 +447,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
           <div class="cd-u s"><b id="cd-s">--</b><span>secondes</span></div>
         </div>
         <p class="done" id="cd-done" hidden>La session a démarré. Écrivez-nous pour la suivante.</p>
-        <p class="next">Session suivante : vendredi 5 février 2027</p>
+        <p class="next">Une session tous les deux mois au Start Lab.</p>
       </aside>
     </div>
   </div>
@@ -674,7 +674,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
         <span class="kicker">Prérequis recommandés</span>
         <div class="pr"><b>Un micro qui fonctionne</b><span>Pour dicter vos demandes à l'IA pendant les ateliers.</span></div>
         <div class="pr"><b>Un compte Claude, payant conseillé</b><span>Pour utiliser toutes les fonctions vues en atelier : projets, agent de veille, Claude Design.</span></div>
-        <p>Créez votre compte avant le 4 décembre pour profiter pleinement des ateliers.</p>
+        <p>Créez votre compte avant le 5 février pour profiter pleinement des ateliers.</p>
       </div>
     </div>
     <div>
@@ -724,7 +724,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
     </div>
 
     <div class="infos">
-      <div class="info"><span class="t"><svg class="ico"><use href="#i-date"/></svg>Date</span><p>Vendredi 4 décembre 2026<br>9h15 – 12h15 et 13h30 – 17h00</p></div>
+      <div class="info"><span class="t"><svg class="ico"><use href="#i-date"/></svg>Date</span><p>Vendredi 5 février 2027<br>9h15 – 12h15 et 13h30 – 17h00</p></div>
       <div class="info"><span class="t"><svg class="ico"><use href="#i-lieu"/></svg>Lieu</span><p>START LAB<br>54 rue de Tilloy, 60000 Beauvais</p></div>
       <div class="info"><span class="t"><svg class="ico"><use href="#i-tel"/></svg>Contact</span><p><a href="tel:+33759029353">07 59 02 93 53</a><br><a href="mailto:contact@istartagency.fr">contact@istartagency.fr</a><br>Réponse sous 72 h</p></div>
       <div class="info"><span class="t"><svg class="ico"><use href="#i-mail"/></svg>Accessibilité</span><p>Situation de handicap : contactez notre référent, Malek SIAB, au même numéro.</p></div>
@@ -736,7 +736,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 <section class="nuit">
   <div class="wrap final">
     <span class="kicker">Six réalisations le soir même</span>
-    <h2>Le 4 décembre, passez à <span class="swoosh">l'action.<svg viewBox="0 0 352 35" preserveAspectRatio="none" aria-hidden="true"><path d="M0 27.2C66 10.2 139.3 34.4 212.6 17.5 285.9 .5 322.6 12.6 351.9 22.3"/></svg></span></h2>
+    <h2>Le 5 février, passez à <span class="swoosh">l'action.<svg viewBox="0 0 352 35" preserveAspectRatio="none" aria-hidden="true"><path d="M0 27.2C66 10.2 139.3 34.4 212.6 17.5 285.9 .5 322.6 12.6 351.9 22.3"/></svg></span></h2>
     <p class="mini-cd" id="mini-cd">Départ dans <b>--</b></p>
     <div class="btns">
       <a class="btn main" href="https://my.weezevent.com/formation-ia-mettez-lia-dans-votre-entreprise-en-une-journee-1" target="_blank" rel="noopener">Réserver ma place <span class="ar">&rarr;</span></a>
@@ -755,7 +755,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
   <p class="partners">Au <b>START LAB</b>Beauvais</p>
 </div></footer>
 
-<div class="mbar"><div><small>4 décembre, Beauvais</small><b>390 € HT</b></div><a class="btn main sm" href="https://my.weezevent.com/formation-ia-mettez-lia-dans-votre-entreprise-en-une-journee-1" target="_blank" rel="noopener">Réserver</a></div>
+<div class="mbar"><div><small>5 février, Beauvais</small><b>390 € HT</b></div><a class="btn main sm" href="https://my.weezevent.com/formation-ia-mettez-lia-dans-votre-entreprise-en-une-journee-1" target="_blank" rel="noopener">Réserver</a></div>
 
 <script>
 const $=(s,r=document)=>r.querySelector(s);
@@ -772,7 +772,7 @@ async function copyText(t,label){try{await navigator.clipboard.writeText(t);toas
 document.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click",()=>copyText(b.dataset.copy,"Adresse copiée")));
 
 /* compte à rebours */
-const START=new Date("2026-12-04T09:15:00+01:00").getTime();
+const START=new Date("2027-02-05T09:15:00+01:00").getTime();
 const pad=n=>String(n).padStart(2,"0");
 function tick(){
   let d=Math.max(0,START-Date.now());
